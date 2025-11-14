@@ -22,3 +22,5 @@ Since this workshop focuses on working with another developer, **do not continue
 ## Submission
 
 1. Submit the URL to your group's GitHub repository.
+
+There is nothing permanent, except change.
